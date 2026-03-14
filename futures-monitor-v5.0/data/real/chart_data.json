@@ -1,0 +1,363 @@
+{
+  "flow_pie": [
+    {
+      "name": "净流入",
+      "value": 9
+    },
+    {
+      "name": "净流出",
+      "value": 14
+    }
+  ],
+  "exchange_pie": [
+    {
+      "name": "大商所",
+      "value": 7
+    },
+    {
+      "name": "郑商所",
+      "value": 7
+    },
+    {
+      "name": "上期所",
+      "value": 9
+    }
+  ],
+  "alert_pie": [
+    {
+      "name": "高预警",
+      "value": 1
+    },
+    {
+      "name": "中预警",
+      "value": 5
+    },
+    {
+      "name": "低预警",
+      "value": 17
+    }
+  ],
+  "top10_bar": [
+    {
+      "name": "FG2607",
+      "value": -21866,
+      "variety": "玻璃",
+      "flow": "净流出"
+    },
+    {
+      "name": "rb2609",
+      "value": 17982,
+      "variety": "螺纹钢",
+      "flow": "净流入"
+    },
+    {
+      "name": "ru2609",
+      "value": 17861,
+      "variety": "天然橡胶",
+      "flow": "净流入"
+    },
+    {
+      "name": "TA2608",
+      "value": -16470,
+      "variety": "PTA",
+      "flow": "净流出"
+    },
+    {
+      "name": "RM2604",
+      "value": -14320,
+      "variety": "菜籽粕",
+      "flow": "净流出"
+    },
+    {
+      "name": "hc2605",
+      "value": 12382,
+      "variety": "热轧卷板",
+      "flow": "净流入"
+    },
+    {
+      "name": "c2607",
+      "value": -9021,
+      "variety": "玉米",
+      "flow": "净流出"
+    },
+    {
+      "name": "ag2606",
+      "value": 7087,
+      "variety": "白银",
+      "flow": "净流入"
+    },
+    {
+      "name": "SR2605",
+      "value": -6689,
+      "variety": "白糖",
+      "flow": "净流出"
+    },
+    {
+      "name": "zn2608",
+      "value": 6471,
+      "variety": "锌",
+      "flow": "净流入"
+    }
+  ],
+  "concentration_scatter": [
+    {
+      "name": "FG2607",
+      "value": [
+        54.14,
+        21.866,
+        3
+      ],
+      "variety": "玻璃"
+    },
+    {
+      "name": "rb2609",
+      "value": [
+        61.94,
+        17.982,
+        2
+      ],
+      "variety": "螺纹钢"
+    },
+    {
+      "name": "ru2609",
+      "value": [
+        74.86,
+        17.861,
+        2
+      ],
+      "variety": "天然橡胶"
+    },
+    {
+      "name": "TA2608",
+      "value": [
+        46.05,
+        16.47,
+        2
+      ],
+      "variety": "PTA"
+    },
+    {
+      "name": "RM2604",
+      "value": [
+        62.84,
+        14.32,
+        2
+      ],
+      "variety": "菜籽粕"
+    },
+    {
+      "name": "hc2605",
+      "value": [
+        68.26,
+        12.382,
+        2
+      ],
+      "variety": "热轧卷板"
+    },
+    {
+      "name": "c2607",
+      "value": [
+        64.67,
+        9.021,
+        1
+      ],
+      "variety": "玉米"
+    },
+    {
+      "name": "ag2606",
+      "value": [
+        57.41,
+        7.087,
+        1
+      ],
+      "variety": "白银"
+    },
+    {
+      "name": "SR2605",
+      "value": [
+        59.24,
+        6.689,
+        1
+      ],
+      "variety": "白糖"
+    },
+    {
+      "name": "zn2608",
+      "value": [
+        68.9,
+        6.471,
+        1
+      ],
+      "variety": "锌"
+    },
+    {
+      "name": "pp2606",
+      "value": [
+        66.75,
+        5.734,
+        1
+      ],
+      "variety": "聚丙烯"
+    },
+    {
+      "name": "cu2608",
+      "value": [
+        69.36,
+        5.068,
+        1
+      ],
+      "variety": "铜"
+    },
+    {
+      "name": "i2609",
+      "value": [
+        78.69,
+        4.4,
+        1
+      ],
+      "variety": "铁矿石"
+    },
+    {
+      "name": "OI2607",
+      "value": [
+        76.84,
+        4.189,
+        1
+      ],
+      "variety": "菜籽油"
+    },
+    {
+      "name": "al2606",
+      "value": [
+        41.16,
+        4.093,
+        1
+      ],
+      "variety": "铝"
+    },
+    {
+      "name": "m2607",
+      "value": [
+        47.82,
+        3.438,
+        1
+      ],
+      "variety": "豆粕"
+    },
+    {
+      "name": "v2604",
+      "value": [
+        76.43,
+        3.108,
+        1
+      ],
+      "variety": "PVC"
+    },
+    {
+      "name": "MA2607",
+      "value": [
+        45.68,
+        2.976,
+        1
+      ],
+      "variety": "甲醇"
+    },
+    {
+      "name": "au2607",
+      "value": [
+        64.04,
+        2.79,
+        1
+      ],
+      "variety": "黄金"
+    },
+    {
+      "name": "jd2606",
+      "value": [
+        67.91,
+        1.789,
+        1
+      ],
+      "variety": "鸡蛋"
+    },
+    {
+      "name": "CF2609",
+      "value": [
+        64.75,
+        1.422,
+        1
+      ],
+      "variety": "棉花"
+    },
+    {
+      "name": "l2606",
+      "value": [
+        43.61,
+        0.628,
+        1
+      ],
+      "variety": "塑料"
+    },
+    {
+      "name": "ni2608",
+      "value": [
+        49.33,
+        0.423,
+        1
+      ],
+      "variety": "镍"
+    }
+  ],
+  "history_line": [
+    {
+      "date": "2026-03-08",
+      "net_inflow": 9,
+      "net_outflow": 5,
+      "high_alert": 1,
+      "total_contracts": 23
+    },
+    {
+      "date": "2026-03-09",
+      "net_inflow": 4,
+      "net_outflow": 10,
+      "high_alert": 4,
+      "total_contracts": 23
+    },
+    {
+      "date": "2026-03-10",
+      "net_inflow": 14,
+      "net_outflow": 4,
+      "high_alert": 2,
+      "total_contracts": 23
+    },
+    {
+      "date": "2026-03-11",
+      "net_inflow": 0,
+      "net_outflow": 0,
+      "high_alert": 1,
+      "total_contracts": 23
+    },
+    {
+      "date": "2026-03-12",
+      "net_inflow": 7,
+      "net_outflow": 5,
+      "high_alert": 1,
+      "total_contracts": 23
+    },
+    {
+      "date": "2026-03-13",
+      "net_inflow": 7,
+      "net_outflow": 11,
+      "high_alert": 4,
+      "total_contracts": 23
+    },
+    {
+      "date": "2026-03-14",
+      "net_inflow": 1,
+      "net_outflow": 0,
+      "high_alert": 1,
+      "total_contracts": 23
+    }
+  ],
+  "update_time": "2026-03-14T07:32:32.211Z"
+}

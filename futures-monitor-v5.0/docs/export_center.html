@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据导出 - 期货监控</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .header { background: #1890ff; color: white; padding: 20px; border-radius: 10px; margin-bottom: 20px; }
+        .export-card { background: white; padding: 20px; border-radius: 10px; margin-bottom: 15px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .export-btn { background: #1890ff; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin: 5px; }
+        .export-btn:hover { background: #096dd9; }
+        .stats { display: flex; gap: 15px; margin: 20px 0; flex-wrap: wrap; }
+        .stat-box { flex: 1; min-width: 120px; background: white; padding: 15px; border-radius: 8px; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>📤 数据导出中心</h1>
+        <p>导出期货监控数据 | 更新时间: 2026-03-14T07:26:59.618Z</p>
+    </div>
+    
+    <div class="export-card">
+        <h2>导出格式选择</h2>
+        <div>
+            <button class="export-btn" onclick="exportJSON()">📊 导出JSON</button>
+            <button class="export-btn" onclick="exportCSV()">📈 导出CSV</button>
+            <button class="export-btn" onclick="exportExcel()">📋 导出Excel</button>
+        </div>
+    </div>
+    
+    <div class="export-card">
+        <h2>数据统计</h2>
+        <div class="stats">
+            <div class="stat-box">
+                <div style="font-size: 1.5rem; font-weight: bold; color: #1890ff;">23</div>
+                <div>监控合约</div>
+            </div>
+            <div class="stat-box">
+                <div style="font-size: 1.5rem; font-weight: bold; color: #52c41a;">9</div>
+                <div>净流入合约</div>
+            </div>
+            <div class="stat-box">
+                <div style="font-size: 1.5rem; font-weight: bold; color: #f5222d;">1</div>
+                <div>高风险预警</div>
+            </div>
+            <div class="stat-box">
+                <div style="font-size: 1.5rem; font-weight: bold; color: #faad14;">3</div>
+                <div>交易所</div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="export-card">
+        <h2>数据预览</h2>
+        <div style="background: #f9f9f9; padding: 15px; border-radius: 8px; max-height: 200px; overflow-y: auto;">
+            <pre>{
+  "date": "2026-03-14",
+  "update_time": "2026-03-14T07:26:59.618Z",
+  "contracts": [
+    {
+      "symbol": "FG2607",
+      "variety": "FG",
+      "variety_name": "玻璃",
+      "exchange": "CZCE",
+      "net_position_chg": -21866,
+      "fund_flow": "净流出",
+      "concentration_ratio": "54.14",
+      "top5_long": 15291,
+      "top5_short": 13789,
+      "total_volume": 52856,
+      "alert": "high",
+      "update_time": "2026-03-14T07:26:59.618Z"
+    },
+    {
+      "symbol": "rb2609",
+      "variet...</pre>
+        </div>
+    </div>
+    
+    <div style="text-align: center; margin-top: 30px;">
+        <button onclick="location.href='chart_version.html'" style="padding: 10px 20px; background: #1890ff; color: white; border: none; border-radius: 5px; margin: 5px;">
+            📊 返回图表版
+        </button>
+        <button onclick="location.href='index.html'" style="padding: 10px 20px; background: #f5f5f5; color: #333; border: none; border-radius: 5px; margin: 5px;">
+            📋 返回基础版
+        </button>
+    </div>
+    
+    <script>
+        const data = {"date":"2026-03-14","update_time":"2026-03-14T07:26:59.618Z","contracts":[{"symbol":"FG2607","variety":"FG","variety_name":"玻璃","exchange":"CZCE","net_position_chg":-21866,"fund_flow":"净流出","concentration_ratio":"54.14","top5_long":15291,"top5_short":13789,"total_volume":52856,"alert":"high","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"rb2609","variety":"rb","variety_name":"螺纹钢","exchange":"SHFE","net_position_chg":17982,"fund_flow":"净流入","concentration_ratio":"61.94","top5_long":23997,"top5_short":14560,"total_volume":53438,"alert":"medium","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"ru2609","variety":"ru","variety_name":"天然橡胶","exchange":"SHFE","net_position_chg":17861,"fund_flow":"净流入","concentration_ratio":"74.86","top5_long":18530,"top5_short":17399,"total_volume":79203,"alert":"medium","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"TA2608","variety":"TA","variety_name":"PTA","exchange":"CZCE","net_position_chg":-16470,"fund_flow":"净流出","concentration_ratio":"46.05","top5_long":22558,"top5_short":23790,"total_volume":48747,"alert":"medium","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"RM2604","variety":"RM","variety_name":"菜籽粕","exchange":"CZCE","net_position_chg":-14320,"fund_flow":"净流出","concentration_ratio":"62.84","top5_long":13580,"top5_short":20288,"total_volume":31745,"alert":"medium","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"hc2605","variety":"hc","variety_name":"热轧卷板","exchange":"SHFE","net_position_chg":12382,"fund_flow":"净流入","concentration_ratio":"68.26","top5_long":16713,"top5_short":8907,"total_volume":30153,"alert":"medium","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"c2607","variety":"c","variety_name":"玉米","exchange":"DCE","net_position_chg":-9021,"fund_flow":"净流出","concentration_ratio":"64.67","top5_long":9521,"top5_short":13511,"total_volume":33643,"alert":"low","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"ag2606","variety":"ag","variety_name":"白银","exchange":"SHFE","net_position_chg":7087,"fund_flow":"净流入","concentration_ratio":"57.41","top5_long":15438,"top5_short":18076,"total_volume":37591,"alert":"low","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"SR2605","variety":"SR","variety_name":"白糖","exchange":"CZCE","net_position_chg":-6689,"fund_flow":"净流出","concentration_ratio":"59.24","top5_long":19941,"top5_short":14622,"total_volume":36499,"alert":"low","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"zn2608","variety":"zn","variety_name":"锌","exchange":"SHFE","net_position_chg":6471,"fund_flow":"净流入","concentration_ratio":"68.90","top5_long":33487,"top5_short":16456,"total_volume":67115,"alert":"low","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"pp2606","variety":"pp","variety_name":"聚丙烯","exchange":"DCE","net_position_chg":5734,"fund_flow":"净流入","concentration_ratio":"66.75","top5_long":3383,"top5_short":6378,"total_volume":14273,"alert":"low","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"cu2608","variety":"cu","variety_name":"铜","exchange":"SHFE","net_position_chg":-5068,"fund_flow":"净流出","concentration_ratio":"69.36","top5_long":7812,"top5_short":6610,"total_volume":16788,"alert":"low","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"i2609","variety":"i","variety_name":"铁矿石","exchange":"DCE","net_position_chg":-4400,"fund_flow":"净流出","concentration_ratio":"78.69","top5_long":7597,"top5_short":5454,"total_volume":17954,"alert":"low","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"OI2607","variety":"OI","variety_name":"菜籽油","exchange":"CZCE","net_position_chg":-4189,"fund_flow":"净流出","concentration_ratio":"76.84","top5_long":33760,"top5_short":37489,"total_volume":55983,"alert":"low","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"al2606","variety":"al","variety_name":"铝","exchange":"SHFE","net_position_chg":4093,"fund_flow":"净流入","concentration_ratio":"41.16","top5_long":10857,"top5_short":10708,"total_volume":37208,"alert":"low","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"m2607","variety":"m","variety_name":"豆粕","exchange":"DCE","net_position_chg":-3438,"fund_flow":"净流出","concentration_ratio":"47.82","top5_long":8297,"top5_short":7620,"total_volume":31715,"alert":"low","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"v2604","variety":"v","variety_name":"PVC","exchange":"DCE","net_position_chg":-3108,"fund_flow":"净流出","concentration_ratio":"76.43","top5_long":21833,"top5_short":19650,"total_volume":42944,"alert":"low","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"MA2607","variety":"MA","variety_name":"甲醇","exchange":"CZCE","net_position_chg":-2976,"fund_flow":"净流出","concentration_ratio":"45.68","top5_long":5737,"top5_short":9734,"total_volume":17081,"alert":"low","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"au2607","variety":"au","variety_name":"黄金","exchange":"SHFE","net_position_chg":-2790,"fund_flow":"净流出","concentration_ratio":"64.04","top5_long":22019,"top5_short":23769,"total_volume":58579,"alert":"low","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"jd2606","variety":"jd","variety_name":"鸡蛋","exchange":"DCE","net_position_chg":1789,"fund_flow":"净流入","concentration_ratio":"67.91","top5_long":14623,"top5_short":17141,"total_volume":45759,"alert":"low","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"CF2609","variety":"CF","variety_name":"棉花","exchange":"CZCE","net_position_chg":1422,"fund_flow":"净流入","concentration_ratio":"64.75","top5_long":21332,"top5_short":21320,"total_volume":78276,"alert":"low","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"l2606","variety":"l","variety_name":"塑料","exchange":"DCE","net_position_chg":-628,"fund_flow":"净流出","concentration_ratio":"43.61","top5_long":27383,"top5_short":30056,"total_volume":67015,"alert":"low","update_time":"2026-03-14T07:26:59.618Z"},{"symbol":"ni2608","variety":"ni","variety_name":"镍","exchange":"SHFE","net_position_chg":-423,"fund_flow":"净流出","concentration_ratio":"49.33","top5_long":14846,"top5_short":10510,"total_volume":32238,"alert":"low","update_time":"2026-03-14T07:26:59.618Z"}],"summary":{"total_contracts":23,"net_inflow":9,"net_outflow":14,"high_alert":1,"medium_alert":5,"low_alert":17,"by_exchange":{"DCE":7,"CZCE":7,"SHFE":9}},"market_status":"休市中","data_source":"enhanced_simulation_v2"};
+        
+        function exportJSON() {
+            const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'futures_data.json';
+            a.click();
+            URL.revokeObjectURL(url);
+            alert('✅ JSON文件已开始下载');
+        }
+        
+        function exportCSV() {
+            const contracts = data.contracts || [];
+            const headers = ['合约代码', '品种', '净持仓变化', '资金流向', '预警级别', '交易所'];
+            const rows = contracts.map(contract => [
+                contract.symbol,
+                contract.variety_name,
+                contract.net_position_chg,
+                contract.fund_flow,
+                contract.alert || 'normal',
+                contract.exchange
+            ]);
+            
+            const csvContent = [
+                headers.join(','),
+                ...rows.map(row => row.map(cell => `"${cell}"`).join(','))
+            ].join('\n');
+            
+            const blob = new Blob(['\ufeff' + csvContent], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'futures_data.csv';
+            a.click();
+            URL.revokeObjectURL(url);
+            alert('✅ CSV文件已开始下载');
+        }
+        
+        function exportExcel() {
+            alert('📊 Excel导出功能需要服务器支持，当前使用CSV替代');
+            exportCSV();
+        }
+    </script>
+</body>
+</html>

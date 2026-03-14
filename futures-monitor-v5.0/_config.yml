@@ -1,0 +1,61 @@
+# GitHub Pages 配置文件
+title: 期货大资金监控系统
+description: 专业的企业级期货市场资金监控与分析平台
+baseurl: "" # 子目录路径，如果部署在子目录下
+url: "https://yourusername.github.io" # 替换为你的GitHub Pages地址
+
+# 构建设置
+markdown: kramdown
+highlighter: rouge
+theme: jekyll-theme-cayman
+
+# 插件
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# SEO设置
+author:
+  name: 大龙虾
+  email: your-email@example.com
+
+# 社交链接
+social:
+  github: yourusername
+  twitter: yourtwitter
+
+# 排除文件
+exclude:
+  - README.md
+  - LICENSE
+  - node_modules/
+  - scripts/
+  - .github/
+  - .gitignore
+  - package.json
+  - package-lock.json
+
+# 包含文件
+include:
+  - _redirects
+  - CNAME
+
+# 默认设置
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+      author: "大龙虾"
+
+# 自定义变量
+futures_monitor:
+  version: "5.0"
+  last_updated: "2026-03-14"
+  features:
+    - "专业图表分析"
+    - "风险预警系统"
+    - "数据导出中心"
+    - "移动端PWA支持"
+    - "真实数据接入"

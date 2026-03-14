@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>期货预警系统</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .header { background: linear-gradient(135deg, #1890ff, #096dd9); color: white; padding: 25px; border-radius: 10px; margin-bottom: 25px; }
+        .alert-card { background: white; padding: 20px; border-radius: 10px; margin-bottom: 15px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .high { border-left: 5px solid #f5222d; }
+        .medium { border-left: 5px solid #faad14; }
+        .low { border-left: 5px solid #52c41a; }
+        .footer { text-align: center; margin-top: 30px; color: #666; }
+    </style>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+    <div class="header">
+        <h1>🔔 期货预警系统</h1>
+        <p>检测到 12 个预警 | 更新时间: 2026-03-14T07:26:59.618Z</p>
+    </div>
+    
+    
+    <div class="alert-card high">
+        <h3>⚠️ 高风险预警</h3>
+        <p><strong>合约:</strong> FG2607 (玻璃)</p>
+        <p><strong>净持仓变化:</strong> <span style="color: #f5222d">
+            -21,866
+        </span></p>
+        <p><strong>资金流向:</strong> 净流出</p>
+        <p><strong>检测时间:</strong> 15:45:19</p>
+    </div>
+    
+    <div class="alert-card medium">
+        <h3>🔔 中风险提醒</h3>
+        <p><strong>合约:</strong> rb2609 (螺纹钢)</p>
+        <p><strong>净持仓变化:</strong> <span style="color: #52c41a">
+            +17,982
+        </span></p>
+        <p><strong>资金流向:</strong> 净流入</p>
+        <p><strong>检测时间:</strong> 15:45:19</p>
+    </div>
+    
+    <div class="alert-card medium">
+        <h3>🔔 中风险提醒</h3>
+        <p><strong>合约:</strong> ru2609 (天然橡胶)</p>
+        <p><strong>净持仓变化:</strong> <span style="color: #52c41a">
+            +17,861
+        </span></p>
+        <p><strong>资金流向:</strong> 净流入</p>
+        <p><strong>检测时间:</strong> 15:45:19</p>
+    </div>
+    
+    <div class="alert-card medium">
+        <h3>🔔 中风险提醒</h3>
+        <p><strong>合约:</strong> TA2608 (PTA)</p>
+        <p><strong>净持仓变化:</strong> <span style="color: #f5222d">
+            -16,470
+        </span></p>
+        <p><strong>资金流向:</strong> 净流出</p>
+        <p><strong>检测时间:</strong> 15:45:19</p>
+    </div>
+    
+    <div class="alert-card medium">
+        <h3>🔔 中风险提醒</h3>
+        <p><strong>合约:</strong> RM2604 (菜籽粕)</p>
+        <p><strong>净持仓变化:</strong> <span style="color: #f5222d">
+            -14,320
+        </span></p>
+        <p><strong>资金流向:</strong> 净流出</p>
+        <p><strong>检测时间:</strong> 15:45:19</p>
+    </div>
+    
+    <div class="alert-card medium">
+        <h3>🔔 中风险提醒</h3>
+        <p><strong>合约:</strong> hc2605 (热轧卷板)</p>
+        <p><strong>净持仓变化:</strong> <span style="color: #52c41a">
+            +12,382
+        </span></p>
+        <p><strong>资金流向:</strong> 净流入</p>
+        <p><strong>检测时间:</strong> 15:45:19</p>
+    </div>
+    
+    <div class="alert-card low">
+        <h3>💡 低风险提示</h3>
+        <p><strong>合约:</strong> c2607 (玉米)</p>
+        <p><strong>净持仓变化:</strong> <span style="color: #f5222d">
+            -9,021
+        </span></p>
+        <p><strong>资金流向:</strong> 净流出</p>
+        <p><strong>检测时间:</strong> 15:45:19</p>
+    </div>
+    
+    <div class="alert-card low">
+        <h3>💡 低风险提示</h3>
+        <p><strong>合约:</strong> ag2606 (白银)</p>
+        <p><strong>净持仓变化:</strong> <span style="color: #52c41a">
+            +7,087
+        </span></p>
+        <p><strong>资金流向:</strong> 净流入</p>
+        <p><strong>检测时间:</strong> 15:45:19</p>
+    </div>
+    
+    <div class="alert-card low">
+        <h3>💡 低风险提示</h3>
+        <p><strong>合约:</strong> SR2605 (白糖)</p>
+        <p><strong>净持仓变化:</strong> <span style="color: #f5222d">
+            -6,689
+        </span></p>
+        <p><strong>资金流向:</strong> 净流出</p>
+        <p><strong>检测时间:</strong> 15:45:19</p>
+    </div>
+    
+    <div class="alert-card low">
+        <h3>💡 低风险提示</h3>
+        <p><strong>合约:</strong> zn2608 (锌)</p>
+        <p><strong>净持仓变化:</strong> <span style="color: #52c41a">
+            +6,471
+        </span></p>
+        <p><strong>资金流向:</strong> 净流入</p>
+        <p><strong>检测时间:</strong> 15:45:19</p>
+    </div>
+    
+    <div class="alert-card low">
+        <h3>💡 低风险提示</h3>
+        <p><strong>合约:</strong> pp2606 (聚丙烯)</p>
+        <p><strong>净持仓变化:</strong> <span style="color: #52c41a">
+            +5,734
+        </span></p>
+        <p><strong>资金流向:</strong> 净流入</p>
+        <p><strong>检测时间:</strong> 15:45:19</p>
+    </div>
+    
+    <div class="alert-card low">
+        <h3>💡 低风险提示</h3>
+        <p><strong>合约:</strong> cu2608 (铜)</p>
+        <p><strong>净持仓变化:</strong> <span style="color: #f5222d">
+            -5,068
+        </span></p>
+        <p><strong>资金流向:</strong> 净流出</p>
+        <p><strong>检测时间:</strong> 15:45:19</p>
+    </div>
+    
+    
+    <div class="footer">
+        <p>🦞 大龙虾期货预警系统 | 数据仅供参考</p>
+        <p><button onclick="location.href='chart_version.html'">📊 查看图表版</button></p>
+    </div>
+    
+    <script>
+        // 30秒自动刷新
+        setTimeout(() => location.reload(), 30000);
+    </script>
+
+<script>
+// 注册Service Worker
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('service-worker.js');
+  });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "期货大资金监控",
+  "short_name": "期货监控",
+  "description": "专业期货市场资金监控与分析系统",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#1890ff",
+  "theme_color": "#1890ff",
+  "icons": [
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

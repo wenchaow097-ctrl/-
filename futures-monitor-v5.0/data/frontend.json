@@ -1,0 +1,75 @@
+{
+  "update_time": "2026-03-14T06:55:07.227Z",
+  "contracts": [
+    {
+      "symbol": "FG409",
+      "variety": "玻璃",
+      "net_change": 14137,
+      "flow": "净流入",
+      "alert": "medium"
+    },
+    {
+      "symbol": "SR409",
+      "variety": "白糖",
+      "net_change": 12747,
+      "flow": "净流入",
+      "alert": "medium"
+    },
+    {
+      "symbol": "m2409",
+      "variety": "豆粕",
+      "net_change": 12600,
+      "flow": "净流入",
+      "alert": "medium"
+    },
+    {
+      "symbol": "pp2409",
+      "variety": "聚丙烯",
+      "net_change": 11774,
+      "flow": "净流入",
+      "alert": "medium"
+    },
+    {
+      "symbol": "MA409",
+      "variety": "甲醇",
+      "net_change": 8185,
+      "flow": "净流入",
+      "alert": "low"
+    },
+    {
+      "symbol": "v2409",
+      "variety": "PVC",
+      "net_change": -6429,
+      "flow": "净流出",
+      "alert": "low"
+    },
+    {
+      "symbol": "i2409",
+      "variety": "铁矿石",
+      "net_change": -6263,
+      "flow": "净流出",
+      "alert": "low"
+    },
+    {
+      "symbol": "TA409",
+      "variety": "PTA",
+      "net_change": 4886,
+      "flow": "净流入",
+      "alert": "low"
+    },
+    {
+      "symbol": "CF409",
+      "variety": "棉花",
+      "net_change": 4733,
+      "flow": "净流入",
+      "alert": "low"
+    },
+    {
+      "symbol": "c2409",
+      "variety": "玉米",
+      "net_change": 884,
+      "flow": "净流入",
+      "alert": "low"
+    }
+  ]
+}

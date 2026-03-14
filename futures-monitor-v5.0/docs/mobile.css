@@ -1,0 +1,6 @@
+/* 移动端优化 */
+@media (max-width: 768px) {
+  body { font-size: 14px; }
+  .chart-container { height: 300px !important; }
+  button { min-height: 44px; min-width: 44px; }
+}

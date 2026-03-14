@@ -1,0 +1,31 @@
+# 期货数据源测试URL
+
+## 上海期货交易所 (SHFE)
+# 持仓排名数据（示例格式，需要验证）
+http://www.shfe.com.cn/data/dailydata/kx/kx20260314.dat
+http://www.shfe.com.cn/data/dailydata/2026/03/dailystock20260314.dat
+http://www.shfe.com.cn/statements/dataview.html?paramid=kx
+
+## 大连商品交易所 (DCE)
+http://www.dce.com.cn/dalianshangpin/xqsj/tjsj26/rtj/rcjccpm/index.html
+
+## 郑州商品交易所 (CZCE)
+http://www.czce.com.cn/cn/jysj/ccpm/H770319index_1.htm
+
+## 第三方数据源
+# 东方财富期货持仓
+http://data.eastmoney.com/futures/shfe.html
+http://data.eastmoney.com/futures/dce.html
+http://data.eastmoney.com/futures/czce.html
+
+# 新浪财经期货
+https://finance.sina.com.cn/futures/quotes/CL.shtml
+https://finance.sina.com.cn/futures/quotes/SC.shtml
+
+# 和讯期货
+http://futures.hexun.com/
+
+## 数据格式说明
+# 1. 官方交易所：通常提供HTML表格或JSON数据
+# 2. 财经网站：提供更友好的API或结构化数据
+# 3. 建议优先使用官方数据，备选第三方数据

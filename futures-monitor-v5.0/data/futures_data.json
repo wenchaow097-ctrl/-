@@ -1,0 +1,133 @@
+{
+  "date": "2026-03-14",
+  "update_time": "2026-03-14T06:55:07.227Z",
+  "contracts": [
+    {
+      "symbol": "FG409",
+      "variety": "玻璃",
+      "name": "玻璃409",
+      "net_position_chg": 14137,
+      "fund_flow": "净流入",
+      "concentration_ratio": "68.27",
+      "top5_long": 39337,
+      "top5_short": 43361,
+      "alert": "medium",
+      "update_time": "2026-03-14T06:55:07.227Z"
+    },
+    {
+      "symbol": "SR409",
+      "variety": "白糖",
+      "name": "白糖409",
+      "net_position_chg": 12747,
+      "fund_flow": "净流入",
+      "concentration_ratio": "41.40",
+      "top5_long": 57951,
+      "top5_short": 31541,
+      "alert": "medium",
+      "update_time": "2026-03-14T06:55:07.227Z"
+    },
+    {
+      "symbol": "m2409",
+      "variety": "豆粕",
+      "name": "豆粕2409",
+      "net_position_chg": 12600,
+      "fund_flow": "净流入",
+      "concentration_ratio": "55.63",
+      "top5_long": 50468,
+      "top5_short": 27256,
+      "alert": "medium",
+      "update_time": "2026-03-14T06:55:07.227Z"
+    },
+    {
+      "symbol": "pp2409",
+      "variety": "聚丙烯",
+      "name": "PP2409",
+      "net_position_chg": 11774,
+      "fund_flow": "净流入",
+      "concentration_ratio": "43.33",
+      "top5_long": 30341,
+      "top5_short": 59749,
+      "alert": "medium",
+      "update_time": "2026-03-14T06:55:07.227Z"
+    },
+    {
+      "symbol": "MA409",
+      "variety": "甲醇",
+      "name": "甲醇409",
+      "net_position_chg": 8185,
+      "fund_flow": "净流入",
+      "concentration_ratio": "54.00",
+      "top5_long": 23767,
+      "top5_short": 63888,
+      "alert": "low",
+      "update_time": "2026-03-14T06:55:07.227Z"
+    },
+    {
+      "symbol": "v2409",
+      "variety": "PVC",
+      "name": "PVC2409",
+      "net_position_chg": -6429,
+      "fund_flow": "净流出",
+      "concentration_ratio": "62.67",
+      "top5_long": 43749,
+      "top5_short": 49135,
+      "alert": "low",
+      "update_time": "2026-03-14T06:55:07.227Z"
+    },
+    {
+      "symbol": "i2409",
+      "variety": "铁矿石",
+      "name": "铁矿石2409",
+      "net_position_chg": -6263,
+      "fund_flow": "净流出",
+      "concentration_ratio": "61.39",
+      "top5_long": 64055,
+      "top5_short": 59978,
+      "alert": "low",
+      "update_time": "2026-03-14T06:55:07.227Z"
+    },
+    {
+      "symbol": "TA409",
+      "variety": "PTA",
+      "name": "PTA409",
+      "net_position_chg": 4886,
+      "fund_flow": "净流入",
+      "concentration_ratio": "61.47",
+      "top5_long": 53463,
+      "top5_short": 33966,
+      "alert": "low",
+      "update_time": "2026-03-14T06:55:07.227Z"
+    },
+    {
+      "symbol": "CF409",
+      "variety": "棉花",
+      "name": "棉花409",
+      "net_position_chg": 4733,
+      "fund_flow": "净流入",
+      "concentration_ratio": "64.02",
+      "top5_long": 21695,
+      "top5_short": 23876,
+      "alert": "low",
+      "update_time": "2026-03-14T06:55:07.227Z"
+    },
+    {
+      "symbol": "c2409",
+      "variety": "玉米",
+      "name": "玉米2409",
+      "net_position_chg": 884,
+      "fund_flow": "净流入",
+      "concentration_ratio": "46.10",
+      "top5_long": 42819,
+      "top5_short": 31943,
+      "alert": "low",
+      "update_time": "2026-03-14T06:55:07.227Z"
+    }
+  ],
+  "summary": {
+    "total_contracts": 10,
+    "net_inflow": 8,
+    "net_outflow": 2,
+    "high_alert": 0,
+    "medium_alert": 4
+  }
+}

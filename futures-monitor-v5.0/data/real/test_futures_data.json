@@ -1,0 +1,181 @@
+{
+  "date": "2026-03-14",
+  "update_time": "2026-03-14T16:56:07.218033",
+  "data_source": "测试数据",
+  "market_status": "测试中",
+  "contracts": [
+    {
+      "symbol": "ag2406",
+      "variety": "ag",
+      "variety_name": "测试品种",
+      "exchange": "SHFE",
+      "net_position_chg": -10000,
+      "fund_flow": "净流出",
+      "concentration_ratio": "50.0",
+      "alert": "low",
+      "update_time": "2026-03-14T16:56:07.218033"
+    },
+    {
+      "symbol": "au2406",
+      "variety": "au",
+      "variety_name": "测试品种",
+      "exchange": "SHFE",
+      "net_position_chg": 500,
+      "fund_flow": "净流入",
+      "concentration_ratio": "52.0",
+      "alert": "low",
+      "update_time": "2026-03-14T16:56:07.218033"
+    },
+    {
+      "symbol": "cu2406",
+      "variety": "cu",
+      "variety_name": "测试品种",
+      "exchange": "SHFE",
+      "net_position_chg": 11000,
+      "fund_flow": "净流入",
+      "concentration_ratio": "54.0",
+      "alert": "medium",
+      "update_time": "2026-03-14T16:56:07.218033"
+    },
+    {
+      "symbol": "al2406",
+      "variety": "al",
+      "variety_name": "测试品种",
+      "exchange": "SHFE",
+      "net_position_chg": -8500,
+      "fund_flow": "净流出",
+      "concentration_ratio": "56.0",
+      "alert": "low",
+      "update_time": "2026-03-14T16:56:07.218033"
+    },
+    {
+      "symbol": "zn2406",
+      "variety": "zn",
+      "variety_name": "测试品种",
+      "exchange": "SHFE",
+      "net_position_chg": 2000,
+      "fund_flow": "净流入",
+      "concentration_ratio": "58.0",
+      "alert": "low",
+      "update_time": "2026-03-14T16:56:07.218033"
+    },
+    {
+      "symbol": "i2409",
+      "variety": "i2",
+      "variety_name": "测试品种",
+      "exchange": "DCE",
+      "net_position_chg": 12500,
+      "fund_flow": "净流入",
+      "concentration_ratio": "60.0",
+      "alert": "medium",
+      "update_time": "2026-03-14T16:56:07.218033"
+    },
+    {
+      "symbol": "j2409",
+      "variety": "j2",
+      "variety_name": "测试品种",
+      "exchange": "DCE",
+      "net_position_chg": -7000,
+      "fund_flow": "净流出",
+      "concentration_ratio": "62.0",
+      "alert": "low",
+      "update_time": "2026-03-14T16:56:07.218033"
+    },
+    {
+      "symbol": "jm2409",
+      "variety": "jm",
+      "variety_name": "测试品种",
+      "exchange": "DCE",
+      "net_position_chg": 3500,
+      "fund_flow": "净流入",
+      "concentration_ratio": "64.0",
+      "alert": "low",
+      "update_time": "2026-03-14T16:56:07.218033"
+    },
+    {
+      "symbol": "pp2409",
+      "variety": "pp",
+      "variety_name": "测试品种",
+      "exchange": "DCE",
+      "net_position_chg": 14000,
+      "fund_flow": "净流入",
+      "concentration_ratio": "66.0",
+      "alert": "medium",
+      "update_time": "2026-03-14T16:56:07.218033"
+    },
+    {
+      "symbol": "l2409",
+      "variety": "l2",
+      "variety_name": "测试品种",
+      "exchange": "DCE",
+      "net_position_chg": -5500,
+      "fund_flow": "净流出",
+      "concentration_ratio": "68.0",
+      "alert": "low",
+      "update_time": "2026-03-14T16:56:07.218033"
+    },
+    {
+      "symbol": "CF401",
+      "variety": "CF",
+      "variety_name": "测试品种",
+      "exchange": "CZCE",
+      "net_position_chg": 5000,
+      "fund_flow": "净流入",
+      "concentration_ratio": "70.0",
+      "alert": "low",
+      "update_time": "2026-03-14T16:56:07.218033"
+    },
+    {
+      "symbol": "SR401",
+      "variety": "SR",
+      "variety_name": "测试品种",
+      "exchange": "CZCE",
+      "net_position_chg": 15500,
+      "fund_flow": "净流入",
+      "concentration_ratio": "72.0",
+      "alert": "medium",
+      "update_time": "2026-03-14T16:56:07.218033"
+    },
+    {
+      "symbol": "TA401",
+      "variety": "TA",
+      "variety_name": "测试品种",
+      "exchange": "CZCE",
+      "net_position_chg": -4000,
+      "fund_flow": "净流出",
+      "concentration_ratio": "74.0",
+      "alert": "low",
+      "update_time": "2026-03-14T16:56:07.218033"
+    },
+    {
+      "symbol": "MA401",
+      "variety": "MA",
+      "variety_name": "测试品种",
+      "exchange": "CZCE",
+      "net_position_chg": 6500,
+      "fund_flow": "净流入",
+      "concentration_ratio": "76.0",
+      "alert": "low",
+      "update_time": "2026-03-14T16:56:07.218033"
+    },
+    {
+      "symbol": "FG401",
+      "variety": "FG",
+      "variety_name": "测试品种",
+      "exchange": "CZCE",
+      "net_position_chg": 17000,
+      "fund_flow": "净流入",
+      "concentration_ratio": "78.0",
+      "alert": "medium",
+      "update_time": "2026-03-14T16:56:07.218033"
+    }
+  ],
+  "summary": {
+    "total_contracts": 15,
+    "net_inflow": 10,
+    "net_outflow": 5,
+    "high_alert": 0,
+    "medium_alert": 5,
+    "low_alert": 10
+  }
+}
